@@ -1,0 +1,69 @@
+/* Common styles */
+html{
+    scroll-behavior: smooth;
+}
+body {
+    overflow-x: hidden; /* keep horizontal scroll hidden */
+    overflow-y: auto;   /* allow vertical scroll */
+    background: #000;
+}
+.side-nav-menu{
+    z-index: 999;
+}
+.nav-tab{
+    z-index: 999;
+}
+ul,li{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.5s;
+}
+img{
+    display: block;
+    max-width: 100%;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin-bottom: 0;
+}
+.loading-screen{
+    z-index: 999;
+}
+
+/* side-menu */
+nav>*{
+    margin-bottom: 20px;
+}
+.menu-controller span,.img-card,.cursor-pointer{
+    cursor: pointer;
+}
+.menu-controller img{
+    width: 50px;
+}
+/* main content */
+.innerlayer{
+    width: 100%;
+    height: 100%;
+    background-color: #f9f6f6ca;
+    top: 100%;
+    transition: .5s;
+    overflow: hidden;
+}
+
+.card:hover .innerlayer{
+    top: 0;
+}
+/* search */
+::placeholder{
+    color:grey !important;
+}
